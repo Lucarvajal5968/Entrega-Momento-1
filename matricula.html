@@ -1,0 +1,74 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula - Curso de Cocina</title>
+</head>
+<body>
+
+    <header>
+        <h1>Formulario de Matrícula al Curso de Cocina</h1>
+        <nav>
+            <a href="./index.html">Volver al Home del Curso</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Inscripción de Estudiantes</h2>
+            <form action="#" method="POST" onsubmit="alert('¡Inscripción realizada con éxito!');">
+                <p>
+                    <label for="nombre">Nombre Completo:</label><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+
+                <p>
+                    <label for="edad">Edad (Máximo 99 años):</label><br>
+                    <input type="number" id="edad" name="edad" min="1" max="99" required>
+                </p>
+
+                <p>
+                    <label for="nivel">Nivel de Experiencia:</label><br>
+                    <select id="nivel" name="nivel" required>
+                        <option value="">-- Selecciona tu nivel --</option>
+                        <option value="principiante">Principiante</option>
+                        <option value="intermedio">Intermedio</option>
+                        <option value="avanzado">Avanzado</option>
+                    </select>
+                </p>
+
+                <p>Selecciona tu Horario de Preferencia:</p>
+                <p>
+                    <input type="radio" id="horario_manana" name="horario" value="Manana" required>
+                    <label for="horario_manana">Mañana</label><br>
+
+                    <input type="radio" id="horario_tarde" name="horario" value="Tarde">
+                    <label for="horario_tarde">Tarde</label><br>
+
+                    <input type="radio" id="horario_noche" name="horario" value="Noche">
+                    <label for="horario_noche">Noche</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="recetario" name="recetario" value="si">
+                    <label for="recetario">Acepto recibir el recetario exclusivo por correo electrónico</label>
+                </p>
+
+                <p>
+                    <label for="alergias">Alergias o Restricciones Alimentarias:</label><br>
+                    <textarea id="alergias" name="alergias" rows="5" cols="40" placeholder="Escribe aquí si tienes alguna alergia o condición médica relevante..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Completar Matrícula</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Escuela de Cocina Presencial. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
